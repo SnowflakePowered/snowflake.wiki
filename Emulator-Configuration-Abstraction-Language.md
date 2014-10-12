@@ -1,5 +1,6 @@
 ## Controller Buttons
 |ECAL Variable|
+|-------------|
 |GAMEPAD_A|
 |GAMEPAD_B|
 |GAMEPAD_X|
