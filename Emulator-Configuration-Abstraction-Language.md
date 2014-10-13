@@ -112,7 +112,7 @@ The ECAL definitions format is how ECAL abstracts information from the template 
             - ["gl", "OpenGL"]
             - ["xvideo", "XVideo"]
             - ["sdl", "SDL"]
-        keys:
+    keys:
         savefile_directory:
             type: path
             description: "Save all save files (*.srm) to this directory"
