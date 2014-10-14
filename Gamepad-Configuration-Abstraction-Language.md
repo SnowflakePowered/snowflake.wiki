@@ -1,1 +1,9 @@
-//todo
+    platform: NINTENDO_NES
+    buttons:
+        - NES_DPAD_UP
+	    - NES_DPAD_DOWN
+	    - NES_DPAD_LEFT
+	    - NES_DPAD_RIGHT
+	    - NES_START
+	    - NES_SELECT
+	
