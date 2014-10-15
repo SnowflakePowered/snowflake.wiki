@@ -1,3 +1,4 @@
+##Controller Defintion
      platform: NINTENDO_NES
      buttons: 
          - NES_DPAD_UP
@@ -9,9 +10,8 @@
          - NES_A
          - NES_B
 	
-     ---
-     controller: nes.yml
 
+#GCAL Controller Mapping
      keyboard:
          KEY_A: 'a'
          KEY_B: 'b'
@@ -83,13 +83,17 @@
          GAMEPAD_DPAD_LEFT: 'hat0left'
          GAMEPAD_DPAD_RIGHT: 'hat0right'
 
-     mappings:
-         NES_DPAD_UP: 'input_player@_up_btn'
-         NES_DPAD_DOWN: 'input_player@_down_btn'
-         NES_DPAD_LEFT: 'input_player@_left_btn'
-         NES_DPAD_RIGHT: 'input_player@_right_btn'
-         NES_START: 'input_player@_start_btn'
-         NES_SELECT: 'input_player@_select_btn'
-         NES_A: 'input_player@_a_btn'
-         NES_B: 'input_player@_b_btn'
-	
+
+
+##GCAL Template
+  
+     input_player@_up_btn = {NES_DPAD_UP}
+     input_player@_down_btn = {NES_DPAD_DOWN}
+     input_player@_left_btn = {NES_DPAD_LEFT}
+     input_player@_right_btn = {NES_DPAD_RIGHT}
+     input_player@_start_btn = {NES_START}
+     input_player@_select_btn =  {NES_SELECT}
+     input_player@_a_btn = {NES_A}
+     input_player@_b_btn = {NES_B}
+
+
