@@ -1,5 +1,6 @@
 ##Controller Defintion
 The controller layout must be defined in GCAL. 
+
      platform: NINTENDO_NES
      buttons: 
          - NES_DPAD_UP
@@ -14,6 +15,7 @@ The controller layout must be defined in GCAL.
 
 #Emulator Controller Button Mapping
 This should be specified in emulator plugin.json.
+
     {
       "gamepad": {
         "GAMEPAD_A": "0",
