@@ -30,6 +30,9 @@ A Typical ECAL Template (*.ecalt) looks like this (excerpt from RetroArch config
  
     # If fullscreen, prefer using a windowed fullscreen mode.
     video_windowed_fullscreen = {video_windowed_fullscreen}
+ 
+    {gamepad_entry_1}
+
 
 #ECAL Definitions Format (definitions.ecal)
 
