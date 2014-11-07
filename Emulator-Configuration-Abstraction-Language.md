@@ -1,4 +1,4 @@
-Emulator Configuration Abstraction Language is the format in which Snowflake expresses configuration files for different emulators, allowing a standardized, serializable way to set options. Configuration files that have been abstracted into ECAL can be (de)serialized from, and into various data interchange formats. ECAL templates are included in each emulator, each emulator plugin is responsible for handling the ECAL data structure once deserialized by the Plugin Manager.
+Emulator Configuration Abstraction Language is the format in which Snowflake expresses configuration files for different emulators, allowing a standardized, serializable way to set options. Configuration files that have been abstracted into ECAL can be (de)serialized from, and into various data interchange formats. ECAL templates are included in each emulator, each emulator plugin is responsible for handling the ECAL data structure once deserialized by the Plugin Manager. This document is WIP, neither the specification nor the implementation is complete or finalized.
 
 ## Configuration Package Structure
 - defaults.yml
