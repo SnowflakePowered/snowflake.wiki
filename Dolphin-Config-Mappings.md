@@ -1,4 +1,5 @@
 `Dolphin.ini [Core]` 
+
 |SIDevice Number|Device Name|
 |---------------|-----------|
 |0|Nothing|
@@ -9,6 +10,7 @@
 |10|TaruKonga (Bongos)|
 
 `Dolphin.ini [Core]` 
+
 |Gamecube Slot Number|Device Name|
 |--------------------|-----------|
 |255|Nothing|
@@ -19,6 +21,7 @@
 |8|GCI Folder|
 
 `WiimoteNew.ini` 
+
 |Source Number|Device Name|
 |-------------|-----------|
 |0|None|
@@ -27,6 +30,7 @@
 |4|Hybrid Wiimote|
 
 `WiimoteNew.ini [BalanceBoard]` 
+
 |Source Number|Device Name|
 |-------------|-----------|
 |0|None|
