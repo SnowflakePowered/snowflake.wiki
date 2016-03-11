@@ -1,4 +1,4 @@
-![Snowflake](branding/Snowflake-Banner-Katakana-256.png) 
+![Snowflake](https://raw.githubusercontent.com/SnowflakePowered/snowflake/master/branding/Snowflake-Banner-Katakana-256.png) 
 =========
 
 **Build Status**
