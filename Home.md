@@ -28,7 +28,7 @@ Every single one of these to-do-items except for adding in submodules will proba
 
 **Backend and Emulator Features**
  - [ ] Squirrel updating for core assemblies and emulators 
- - [ ] Implement more emulators (After C# API Features is completed, most of them have to do with the confusing Emulator Configuration subsystem.)
+ - [ ] Implement more emulators (API v1.0.0)
  - [ ] Improved MAME and DOSBOX support
  - [ ] OpenVGDB scrapers
  - [ ] LaunchBox Metadata.xml support (do we want to read this into an awagame-like database)
