@@ -23,6 +23,7 @@
  - [ ] Implement PluginConfiguration with a SimpleKeyValueStore
  - [ ] Smarter AJAX/IPC framework?
  - [ ] Add-in plugins as submodules
+Every single one of these to-do-lists except for adding in submodules will probably break existing API. Once they have been completed, the API will be promoted to 1.0.0-alpha and locked in for good.
 
 **Backend and Emulator Features**
  - [ ] Squirrel updating for core assemblies and emulators 
@@ -39,6 +40,8 @@
  - [ ] Design a **framework-less** bootstrap that can be used to handle package management and theme bootstrapping from electron (Needs to inject base Snowball JavaScript)
  - [ ] Rewrite the frontend to use Polymer 1.0, [@PolymerElements/iron-list#168](https://github.com/PolymerElements/iron-list/pull/168 seems promising.) (Should improve performance a lot!)
  - [ ] Redesign the frontend to be more user-friendly.
+
+After Squirrel updating has been implemented and the HTML frontend is _usable_, we will be able to approach Alpha.
 
 **Documentation and Testing**
  - [ ] Redesign logo and typemark to be cleaner 
