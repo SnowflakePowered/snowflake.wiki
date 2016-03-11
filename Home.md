@@ -15,7 +15,7 @@
 
 ## Roadmap
 
-**C# API Features***
+**C# API Features**
  - [x] Implement Dapper in database access 
  - [ ] Reflection-based Emulator Configuration API
  - [ ] Generic ConfigurationFlagStore
