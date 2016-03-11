@@ -38,7 +38,7 @@ Every single one of these to-do-items except for adding in submodules will proba
 **Frontend Features**
  - [ ] Rewrite JSON API to use ES7 async/await with Babel instead of CoffeeScript.
  - [ ] Expose package manager to JavaScript.
- - [ ] Design a **framework-less** bootstrap that can be used to handle package management and theme bootstrapping from electron (Needs to inject base Snowball JavaScript)
+ - [ ] Design a **framework-less** bootstrap that can be used to handle package management and theme bootstrapping from electron (Needs to inject base snowflake JavaScript)
  - [ ] Rewrite the frontend to use Polymer 1.0, [@PolymerElements/iron-list#168](https://github.com/PolymerElements/iron-list/pull/168 seems promising.) (Should improve performance a lot!)
  - [ ] Redesign the frontend to be more user-friendly.
 
