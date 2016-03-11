@@ -41,6 +41,7 @@
  - [ ] Redesign the frontend to be more user-friendly.
 
 **Documentation and Testing**
+ - [ ] Redesign logo and typemark to be cleaner 
  - [ ] Write tests and attempt to get coverage back to 60-70% covered
  - [ ] Write comprehensive documents on how to get started writing themes for Snowflake
  - [ ] Write comprehensive API documentation on how Snowflake's internals function
