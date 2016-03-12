@@ -23,6 +23,7 @@
  - [ ] Implement PluginConfiguration with a SimpleKeyValueStore
  - [ ] Smarter AJAX/IPC framework?
  - [ ] Add-in plugins as submodules
+ - [ ] Remove MediaStore
 
 Every single one of these to-do-items except for adding in submodules will probably break existing API. Once they have been completed, the API will be promoted to 1.0.0-alpha and locked in for good.
 
