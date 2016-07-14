@@ -17,13 +17,12 @@
 
 **C# API Features**
  - [x] Implement Dapper in database access 
- - [ ] Reflection-based Emulator Configuration API
- - [ ] Generic ConfigurationFlagStore
- - [ ] Plugin-based Controller Enumeration
+ - [x] Reflection-based Emulator Configuration API
+ - [x] Plugin-based Controller Enumeration
  - [ ] Implement PluginConfiguration with a SimpleKeyValueStore
  - [ ] Smarter AJAX/IPC framework?
  - [ ] Add-in plugins as submodules
- - [ ] Remove MediaStore
+ - [x] Remove MediaStore
 
 Every single one of these to-do-items except for adding in submodules will probably break existing API. Once they have been completed, the API will be promoted to 1.0.0-alpha and locked in for good.
 
@@ -33,8 +32,8 @@ Every single one of these to-do-items except for adding in submodules will proba
  - [ ] Improved MAME and DOSBOX support
  - [ ] OpenVGDB scrapers
  - [ ] LaunchBox Metadata.xml support (do we want to read this into an awagame-like database)
- - [ ] awagame database support (build a new one with game-only TOSECs, Redump, and No-Intro dats)
- - [ ] ZIP file support when launching and running games
+ - [x] awagame database support (build a new one with game-only TOSECs, Redump, and No-Intro dats)
+ - [x] ZIP file support when launching and running games
 
 **Frontend Features**
  - [ ] Rewrite JSON API to use ES7 async/await with Babel instead of CoffeeScript.
@@ -57,4 +56,4 @@ After Squirrel updating has been implemented and the HTML frontend is _usable_, 
  - [ ] Cross-frontend cloud features
  - [ ] Linux support (Currently builds on Mono, but System.Data.Sqlite is not being co-operative when testing)
  - [ ] CoreCLR support (May require rewrite fork with integrated plugins, depends if MEF gets ported to .NET CORE)
- - [ ] C++/CLR access to libRetro (Might be worth rewriting, too large of a job here, see [@teamphoenix/Phoenix](https://github.com/team-phoenix/Phoenix)
+ - [ ] C++/CLR access to libRetro (Might be worth rewriting, too large of a job here, see [@team-phoenix/Phoenix](https://github.com/team-phoenix/Phoenix)
